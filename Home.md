@@ -6,12 +6,7 @@ This is not a documentation but will rather teach you how to use it.
 1. What is PHardwareITK?
 2. Basic Stuff
 3. Structure of PHardwareITK
-4. Submodules
-5. How It can be used
-6. How to use it
-7. Extensions
-8. System
-9. PENV
+4. How It can be used
 
 # What is PHardwareITK?
 
@@ -36,4 +31,83 @@ To install PHardwareITK
 **Powershell**
 ```powershell
     pip install phardwareitk
+```
+
+Always Remember that the actual name of the module is in lowercase.
+
+# Structure of PHardwareITK
+
+PHardwareITK has a very easy to understand Structure
+
+
+    PHardwareITK -
+      System -
+        ... (py files)
+      FileSystem -
+        ... (py files)
+      GUI -
+        ... (py files)
+      CLI -
+        ... (py files)
+      ErrorSystem -
+        ... (py files)
+      GPU -
+        ... (py files)
+      Memory -
+        ... (py files)
+      HGame -
+        ... (py files)
+      ModuleController (**kinda useless**) -
+        ... (py files)
+      PLTEC -
+        ... (py files)
+      PENV -
+        ... (py files)
+      Extensions -
+        ... (py files)
+      Dependencies.py
+      LIB.py
+
+# How It can be used
+
+PHardwareITK can be used in various ways the most common way is to communicate to Hardware or emulate Low Level languages. For one example let's take the Extensions/C.py file which is used to emulate C in Python. Python is made by C and also provides CTypes which is a really useful module but rather this file (C.py) actually even supports funcs like sizeof and uses a bunch of classes. It has pointers and more. Here take this code for example -
+
+```python
+    from phardwareitk.Extensions import C
+    # Making a structure like this
+    # struct mystruct {
+    #     uint8_t Val1;
+    #     uint8_t Val2;
+    #     uintt64_t ExtraVal;
+    #     char* Operation;
+    #     char Reserved[6];
+    # };
+    mystructformat = {
+        "Val1": {
+            "type": Uint8_t,
+            "value": Uint8_t(0)
+        },
+        "Val2": {
+            "type": Uint8_t,
+            "value": Uint8_t(0)
+        },
+        "ExtraVal": {
+            "type": Uint64_t,
+            "value": Uint64_t(0)
+        },
+        "Operation": {
+            "type": Pointer,
+            "value": Pointer(Char())
+        },
+        "Reserved": {
+            "type": Array,
+            "value": Array(Char(), 6),
+            "length": 6
+        }
+    }
+    mystruct = Struct(mystructformat)
+    data = b""
+    with open("test.bin", "rb") as f: #Assuming a test.bin file exists with the data
+        struct.fill_f(f) # Automatically fills the struct with the needed number of bytes
+    print(struct.access("Operation")) # Gets the value of Operation
 ```
