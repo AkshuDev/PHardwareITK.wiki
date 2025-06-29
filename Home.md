@@ -106,8 +106,11 @@ PHardwareITK can be used in various ways the most common way is to communicate t
         }
     }
     mystruct = Struct(mystructformat)
-    data = b""
     with open("test.bin", "rb") as f: #Assuming a test.bin file exists with the data
-        struct.fill_f(f) # Automatically fills the struct with the needed number of bytes
-    print(struct.access("Operation")) # Gets the value of Operation
+        mystruct.fill_f(f) # Automatically fills the struct with the needed number of bytes
+    print(mystruct.access("Operation")) # Gets the value of Operation
 ```
+
+This basically Makes a structure but in Python instead of C. Now we do have the structs module in Python but the struct module has limited format, for example it doesn't have pointers unless used in '@' mode. C.py File Gives full C structure functionality.
+
+So PHardwareITK has n number of uses.
