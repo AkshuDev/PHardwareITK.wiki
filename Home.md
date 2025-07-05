@@ -80,7 +80,7 @@ PHardwareITK can be used in various ways the most common way is to communicate t
     # struct mystruct {
     #     uint8_t Val1;
     #     uint8_t Val2;
-    #     uintt64_t ExtraVal;
+    #     uint64_t ExtraVal;
     #     char* Operation;
     #     char Reserved[6];
     # };
