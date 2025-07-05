@@ -87,24 +87,23 @@ PHardwareITK can be used in various ways the most common way is to communicate t
     mystructformat = {
         "Val1": {
             "type": Uint8_t,
-            "value": Uint8_t(0)
+            "value": None
         },
         "Val2": {
             "type": Uint8_t,
-            "value": Uint8_t(0)
+            "value": None
         },
         "ExtraVal": {
             "type": Uint64_t,
-            "value": Uint64_t(0)
+            "value": None
         },
         "Operation": {
-            "type": Pointer,
-            "value": Pointer(Char())
+            "type": Pointer[Char],
+            "value": None
         },
         "Reserved": {
-            "type": Array,
-            "value": Array(Char(), 6),
-            "length": 6
+            "type": Array[Char, 6],
+            "value": None
         }
     }
     mystruct = Struct(mystructformat)
