@@ -12,7 +12,9 @@ This is not a documentation but will rather teach you how to use it.
 
 # What is PHardwareITK?
 
-PHardwareITK is a python module designed to provide users a toolkit for handling Hardware level tasks or Low Level tasks that are usually done in C or such.
+PHardwareITK is a python module family designed to provide users a toolkit for handling Hardware level tasks or Low Level tasks that are usually done in C or such. The main module is PHardwareITK itself (phardwareitk on PyPi). Extensions for the main module and the main module togather make the PHardwareITK family.
+
+The Extensions of PHardwareITK usually have 2 parts. Part 1 is the family itself hence: PHardwareITK (phardwareitk on PyPi), and Part 2 is the extension name. For example -> Pheonix Hardware Interface Toolkit Extension C is called PHardwareITK_C and phardwareitk_c on PyPi.
 
 It provides a comprehensive toolkit that includes working with files, system, C, Assembly, GUI, Windows, Linux, and more. It also includes a full blown Virtual Machine (**It is more of a computer on its own**) that has custom BIOS, accepts only .vasm (**Virtual Assembly**) and .py (**Python**) files.
 
