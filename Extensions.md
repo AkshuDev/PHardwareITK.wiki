@@ -26,6 +26,22 @@ There are 2 types of Extensions in the PHardwareITK family.
 These extensions come pre-coded inside the Extensions Submodule of the PHardwareITK (main module). They are often used by other code of PHardwareITK module. Examples were provided above.
 
 ## Separate/Module Extensions
-These Extensions are not pre-installed/pre-coded and are often downloaded via package managers such as **pip**. These are not used by the main module itself but these types of extensions do need the presence of the main module. Example PHardwareITK_C (phardwareitk_c on PyPi).
+These Extensions are not pre-installed/pre-coded and are often downloaded via package managers such as **pip**. These are not used by the main module itself but these types of extensions do need the presence of the main module. Example PHardwareITK_C (phardwareitk_c on PyPi)..
+
+These modules have a naming scheme. They are often divided into 2 parts **(family name)** and **(extension name)** and are joined via a **_**.
 
 # What do they do?
+As told before, they enhance the capabilities of the main module such as adding support for C or Windows or Linux and more. They might also add new capabilities into the module itself.
+
+# How to download them?
+You can only download the **Module Extensions** as the **Base Extensions** are pre-coded/pre-installed. To install them you must use a package manager such as **pip** and install them via their name which follow the naming scheme provided above.
+
+Bash/Powershell/Cmd
+```bash
+    pip install <module name>
+
+Example -
+
+Bash/Powershell/Cmd
+```bash
+    pip install phardwareitk_c
