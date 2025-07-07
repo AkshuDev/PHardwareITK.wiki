@@ -7,5 +7,6 @@
 4. How to download them?
 5. How to use them.
 6. Requirements to use them.
+7. Examples.
 
 # What are PHardwareITK Extensions?
