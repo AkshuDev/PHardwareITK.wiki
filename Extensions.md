@@ -39,9 +39,11 @@ You can only download the **Module Extensions** as the **Base Extensions** are p
 Bash/Powershell/Cmd
 ```bash
     pip install <module name>
+```
 
 Example -
 
 Bash/Powershell/Cmd
 ```bash
     pip install phardwareitk_c
+```
